@@ -1,0 +1,176 @@
+{
+ "titulo": "Árbol de Lucía (ejemplo)",
+ "arboles": [
+  {
+   "id": "yo",
+   "nombre": "Lucía",
+   "anio": 1990,
+   "mujer": true
+  }
+ ],
+ "centro": "bogota",
+ "grupos": [
+  [
+   "pa",
+   "Los Marín",
+   "Por el lado de papá"
+  ],
+  [
+   "ma",
+   "Los Duarte",
+   "Por el lado de mamá"
+  ]
+ ],
+ "rotulos": [
+  {
+   "texto": "Mar Caribe",
+   "lat": 11.4,
+   "lon": -76.4,
+   "desde": 0.12,
+   "hasta": 9
+  },
+  {
+   "texto": "Océano Atlántico",
+   "lat": 33,
+   "lon": -42,
+   "desde": 0,
+   "hasta": 0.1
+  },
+  {
+   "texto": "Océano Pacífico",
+   "lat": 4.6,
+   "lon": -78.6,
+   "desde": 0.05,
+   "hasta": 9
+  }
+ ],
+ "lugares": {
+  "bogota": {
+   "nombre": "Bogotá",
+   "lon": -74.072,
+   "lat": 4.711
+  },
+  "medellin": {
+   "nombre": "Medellín",
+   "lon": -75.564,
+   "lat": 6.252
+  },
+  "cali": {
+   "nombre": "Cali",
+   "lon": -76.532,
+   "lat": 3.452
+  },
+  "barranquilla": {
+   "nombre": "Barranquilla",
+   "lon": -74.796,
+   "lat": 10.964
+  },
+  "cartagena": {
+   "nombre": "Cartagena",
+   "lon": -75.479,
+   "lat": 10.391
+  },
+  "santa marta": {
+   "nombre": "Santa Marta",
+   "lon": -74.199,
+   "lat": 11.241
+  },
+  "riohacha": {
+   "nombre": "Riohacha",
+   "lon": -72.907,
+   "lat": 11.544
+  },
+  "valledupar": {
+   "nombre": "Valledupar",
+   "lon": -73.253,
+   "lat": 10.463
+  },
+  "monteria": {
+   "nombre": "Montería",
+   "lon": -75.881,
+   "lat": 8.748
+  },
+  "sincelejo": {
+   "nombre": "Sincelejo",
+   "lon": -75.398,
+   "lat": 9.305
+  },
+  "mompox": {
+   "nombre": "Mompox",
+   "lon": -74.427,
+   "lat": 9.242
+  },
+  "bucaramanga": {
+   "nombre": "Bucaramanga",
+   "lon": -73.119,
+   "lat": 7.119
+  },
+  "cucuta": {
+   "nombre": "Cúcuta",
+   "lon": -72.505,
+   "lat": 7.894
+  },
+  "tunja": {
+   "nombre": "Tunja",
+   "lon": -73.362,
+   "lat": 5.535
+  },
+  "manizales": {
+   "nombre": "Manizales",
+   "lon": -75.517,
+   "lat": 5.07
+  },
+  "pereira": {
+   "nombre": "Pereira",
+   "lon": -75.696,
+   "lat": 4.813
+  },
+  "armenia": {
+   "nombre": "Armenia",
+   "lon": -75.681,
+   "lat": 4.534
+  },
+  "honda": {
+   "nombre": "Honda",
+   "lon": -74.742,
+   "lat": 5.204
+  },
+  "ibague": {
+   "nombre": "Ibagué",
+   "lon": -75.232,
+   "lat": 4.439
+  },
+  "neiva": {
+   "nombre": "Neiva",
+   "lon": -75.289,
+   "lat": 2.927
+  },
+  "villavicencio": {
+   "nombre": "Villavicencio",
+   "lon": -73.637,
+   "lat": 4.142
+  },
+  "popayan": {
+   "nombre": "Popayán",
+   "lon": -76.613,
+   "lat": 2.438
+  },
+  "pasto": {
+   "nombre": "Pasto",
+   "lon": -77.281,
+   "lat": 1.214
+  },
+  "madrid": {
+   "nombre": "Madrid, España",
+   "lon": -3.703,
+   "lat": 40.417,
+   "lejos": true
+  },
+  "sevilla": {
+   "nombre": "Sevilla, España",
+   "lon": -5.984,
+   "lat": 37.389,
+   "lejos": true
+  }
+ }
+}

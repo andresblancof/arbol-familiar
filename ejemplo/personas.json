@@ -1,0 +1,118 @@
+{
+ "a": {
+  "nombres": "Lucía",
+  "apellido1": "Marín",
+  "apellido2": "Duarte",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Bogotá",
+  "vive": "si",
+  "bodaLugar": "Bogotá",
+  "bodaAnio": "1986"
+ },
+ "ap": {
+  "nombres": "Tomás",
+  "apellido1": "Marín",
+  "apellido2": "Quiroga",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Honda",
+  "vive": "si",
+  "hermanos": "Clara Marín Quiroga\nRafael Marín Quiroga",
+  "fam": [
+   {
+    "n": "Clara Marín Quiroga",
+    "f": "Lo contó Lucía (inventado)",
+    "nota": "Fue maestra de escuela.",
+    "h": [
+     {
+      "con": "Hernán Prieto"
+     },
+     {
+      "n": "Diego Prieto Marín"
+     },
+     {
+      "n": "Paula Prieto Marín"
+     }
+    ]
+   }
+  ]
+ },
+ "am": {
+  "nombres": "Elena",
+  "apellido1": "Duarte",
+  "apellido2": "Soto",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Tunja",
+  "vive": "si",
+  "hermanos": "Ignacio Duarte Soto"
+ },
+ "app": {
+  "nombres": "Julián",
+  "apellido1": "Marín",
+  "apellido2": "Acosta",
+  "estado": "documento",
+  "fuente": "Bautismo de 1921, parroquia de ejemplo (inventado)",
+  "naceLugar": "Mompox",
+  "naceAnio": "1921",
+  "vive": "no",
+  "muereAnio": "1994",
+  "muereLugar": "Honda",
+  "hermanos": "Teresa Marín Acosta (1918)",
+  "recuerdo": "Trabajaba en los barcos del río Magdalena.\n\nUn día se bajó en Honda y no volvió a subir."
+ },
+ "apm": {
+  "nombres": "Rosa",
+  "apellido1": "Quiroga",
+  "apellido2": "Vélez",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Honda",
+  "naceAnio": "1926",
+  "vive": "no",
+  "muereAnio": "2003"
+ },
+ "amp": {
+  "nombres": "Pedro Pablo",
+  "apellido1": "Duarte",
+  "apellido2": "Rincón",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Tunja",
+  "naceAnio": "1919",
+  "vive": "no",
+  "muereAnio": "1988"
+ },
+ "amm": {
+  "nombres": "Mercedes",
+  "apellido1": "Soto",
+  "apellido2": "Lara",
+  "estado": "familia",
+  "fuente": "Lo contó la familia (ejemplo inventado)",
+  "naceLugar": "Bucaramanga",
+  "naceAnio": "1924",
+  "vive": "no"
+ },
+ "appp": {
+  "nombres": "Vicente",
+  "apellido1": "Marín",
+  "apellido2": "Prado",
+  "estado": "pista",
+  "fuente": "Un tío decía que venía de Sevilla. Falta un papel (inventado)",
+  "naceLugar": "Sevilla, España",
+  "naceAnio": "hacia 1885",
+  "vive": "no",
+  "duda": true
+ },
+ "appm": {
+  "nombres": "Dolores",
+  "apellido1": "Acosta",
+  "apellido2": "Mejía",
+  "estado": "documento",
+  "fuente": "Bautismo de 1921, parroquia de ejemplo (inventado)",
+  "naceLugar": "Mompox",
+  "naceAnio": "1892",
+  "vive": "no"
+ }
+}

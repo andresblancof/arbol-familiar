@@ -1,0 +1,56 @@
+{
+ "bautismo-1921": {
+  "src": "doc-bautismo-1921.jpg",
+  "w": 1000,
+  "h": 760,
+  "m": [
+   {
+    "k": "app",
+    "t": "El niño: Julián",
+    "x": 6.5,
+    "y": 40.53,
+    "w": 23.16,
+    "h": 6.32
+   },
+   {
+    "k": "appp",
+    "t": "El papá: Vicente Marín",
+    "x": 42.23,
+    "y": 40.53,
+    "w": 23.3,
+    "h": 6.32
+   },
+   {
+    "k": "appm",
+    "t": "La mamá: Dolores Acosta",
+    "x": 14.04,
+    "y": 49.21,
+    "w": 24.63,
+    "h": 6.32
+   }
+  ]
+ },
+ "barco-1948": {
+  "src": "doc-barco-1948.jpg",
+  "w": 1000,
+  "h": 760,
+  "m": [
+   {
+    "k": "app",
+    "t": "Julián Marín, ayudante de máquinas",
+    "x": 6.5,
+    "y": 49.21,
+    "w": 58.34,
+    "h": 6.32
+   },
+   {
+    "k": "",
+    "t": "La fecha del viaje",
+    "x": 6.5,
+    "y": 23.16,
+    "w": 32.72,
+    "h": 6.32
+   }
+  ]
+ }
+}

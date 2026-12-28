@@ -1,0 +1,48 @@
+[
+ {
+  "id": "rio",
+  "a": "yo",
+  "g": "pa",
+  "t": "El hombre que se bajó en Honda",
+  "r": "1885 a 1994",
+  "s": "Julián Marín trabajaba en los barcos del Magdalena. Un viaje le cambió la vida.",
+  "d": "barco-1948",
+  "m": 0,
+  "pa": [
+   {
+    "y": "1921",
+    "t": "Nace en Mompox",
+    "x": "Lo bautizaron el 14 de marzo. El cura anotó a sus papás, Vicente y Dolores.",
+    "d": "bautismo-1921",
+    "m": 0
+   },
+   {
+    "y": "Hacia 1885",
+    "t": "¿Un abuelo de Sevilla?",
+    "x": "Un tío decía que Vicente venía de Sevilla. Ningún papel lo prueba todavía.",
+    "e": "s",
+    "q": "De Sevilla a Mompox",
+    "mapa": [
+     "sevilla",
+     "mompox"
+    ]
+   },
+   {
+    "y": "1948",
+    "t": "Llega a Honda",
+    "x": "Su nombre está en la lista de un vapor. Era ayudante de máquinas.",
+    "d": "barco-1948",
+    "m": 0
+   },
+   {
+    "y": "Después",
+    "t": "Se queda",
+    "x": "La familia cuenta que conoció a Rosa en el puerto y no volvió a subir al barco.",
+    "e": "f",
+    "q": "Julián y Rosa"
+   }
+  ],
+  "fin": "<h3>Lo que falta</h3><p>El bautismo de Vicente en Sevilla. Hasta que aparezca, ese origen es solo una pista.</p>",
+  "pre": "¿Qué recuerdan de Julián y del río?"
+ }
+]

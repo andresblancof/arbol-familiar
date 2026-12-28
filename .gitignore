@@ -1,0 +1,8 @@
+# Los datos de tu familia nunca se suben
+/familia/
+/familia-*/
+/salida/
+__pycache__/
+.DS_Store
+*.ged
+*.skill

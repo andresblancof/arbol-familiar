@@ -1,0 +1,4 @@
+Este repo incluye código adaptado de Storigin (https://github.com/etienne0101/storigin),
+bajo la licencia Apache 2.0. El texto completo está en licencias/Apache-2.0.txt.
+La parte adaptada es el abanico de antepasados y la regla de los años, en plantilla/index.html.
+Se cambió para mostrar hermanos, pistas y documentos.

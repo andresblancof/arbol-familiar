@@ -1,0 +1,32 @@
+{
+ "bautismo-1921": {
+  "titulo": "El bautismo de Julián",
+  "fecha": "14 de marzo de 1921",
+  "lugar": "Mompox",
+  "texto": "El cura anotó a los papás de Julián: Vicente Marín y Dolores Acosta.\n\nEste papel es inventado. Sirve para mostrar cómo se marca un documento.",
+  "fuente": "Documento inventado para el ejemplo",
+  "personas": [
+   "app",
+   "appp",
+   "appm"
+  ],
+  "imgs": [
+   "bautismo-1921"
+  ],
+  "orden": 1
+ },
+ "barco-1948": {
+  "titulo": "La lista de un barco del río",
+  "fecha": "2 de julio de 1948",
+  "lugar": "Honda",
+  "texto": "Julián Marín aparece como ayudante de máquinas de un vapor que llegó a Honda.\n\nEste papel es inventado.",
+  "fuente": "Documento inventado para el ejemplo",
+  "personas": [
+   "app"
+  ],
+  "imgs": [
+   "barco-1948"
+  ],
+  "orden": 2
+ }
+}
