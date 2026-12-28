@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Hace arbol-familiar.skill, para instalar todo como una skill de Claude. Nunca incluye familia/."""
+"""Hace arbol-familiar.zip, para instalar todo como una skill de Claude. Nunca incluye familia/."""
 import zipfile
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 VAN = ['SKILL.md', 'NOTICE', 'plantilla', 'scripts', 'ejemplo', 'docs', 'licencias']
-destino = Path.cwd() / 'arbol-familiar.skill'
+destino = Path.cwd() / 'arbol-familiar.zip'
 with zipfile.ZipFile(destino, 'w', zipfile.ZIP_DEFLATED) as z:
     for v in VAN:
         p = RAIZ / v

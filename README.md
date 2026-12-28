@@ -26,7 +26,11 @@ Abre `salida/index.html`. Lo que escribas ahí se guarda solo en ese navegador.
 
 Hay dos formas. Las dos llevan lo mismo.
 
-**Como skill.** Instala el archivo `arbol-familiar.skill` en Claude. Si no lo tienes, sale con `python3 scripts/empaquetar.py`.
+**Como skill.** Es la forma más fácil.
+
+1. [Descarga la skill](https://github.com/andresblancof/arbol-familiar/raw/main/arbol-familiar.zip). No abras ni descomprimas el archivo.
+2. Entra a [claude.ai/plugins](https://claude.ai/plugins), toca **Add** y después **Upload plugin**.
+3. Escoge el archivo que descargaste.
 
 **Con esta carpeta.** Ábrela con Claude Code, o conéctala en la app de Claude en tu computador.
 
